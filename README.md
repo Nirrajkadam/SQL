@@ -66,3 +66,4 @@ The **Smart Study Web App** is built locally directly in this workspace. It requ
    * **Bilingual Notes**: Click the "English / मराठी" button in the header to cycle between English explanations, Marathi translations, or seeing both side-by-side.
    * **Live SQL Playground**: Select a table (employees, departments, sales) from the selector to preview it. Type SQL queries directly in the code editor and click **Run Query** to see the compiled output tables directly in your browser!
    * **Interview Prep Tabs**: Switch from "Topics" to "Interview Prep" in the study panel to test yourself with mock interview questions and click-to-reveal answers.
+
