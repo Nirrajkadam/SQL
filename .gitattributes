@@ -1,4 +1,4 @@
-*.js linguist-vendored linguist-detectable=false
-*.css linguist-vendored linguist-detectable=false
-*.html linguist-vendored linguist-detectable=false
-*.md linguist-detectable=true
+*.js linguist-vendored
+*.css linguist-vendored
+*.html linguist-vendored
+*.md linguist-detectable
